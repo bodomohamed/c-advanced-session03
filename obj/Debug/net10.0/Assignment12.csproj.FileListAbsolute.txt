@@ -1,0 +1,16 @@
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.exe
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.deps.json
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.runtimeconfig.json
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.runtimeconfig.dev.json
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.dll
+D:\Assignments\Assignment12\Assignment12\bin\Debug\net10.0\Assignment12.pdb
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.GeneratedMSBuildEditorConfig.editorconfig
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.AssemblyInfoInputs.cache
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.AssemblyInfo.cs
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.csproj.CoreCompileInputs.cache
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.dll
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\refint\Assignment12.dll
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.pdb
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignment12.genruntimeconfig.cache
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\ref\Assignment12.dll
+D:\Assignments\Assignment12\Assignment12\obj\Debug\net10.0\Assignme.5357AF72.Up2Date
